@@ -92,13 +92,6 @@ streamlit run app.py
 
 The app will open at `http://localhost:8501`.
 
-## 📈 Possible Next Steps
-
-- Try gradient boosting models (XGBoost/LightGBM) for further comparison
-- Add SHAP values for per-prediction explainability
-- Incorporate a proper time-windowed churn definition using timestamped usage data
-- A/B test retention interventions informed by the model's top features
-
 ## 📄 License
 
 This project uses a public dataset released under the [Apache 2.0 License](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) via Kaggle/IBM.
