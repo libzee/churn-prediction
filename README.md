@@ -5,7 +5,6 @@ A machine learning project that predicts whether a telecom/internet subscription
 **🔗 Live demo:** [churn-predictor-libzee.streamlit.app](https://churn-predictor-libzee.streamlit.app)
 
 ![Customer Churn Predictor](screenshot.png)
-*(Add a screenshot of the app here — save one as `screenshot.png` in the repo root)*
 
 ---
 
